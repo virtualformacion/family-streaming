@@ -43,11 +43,9 @@ exports.handler = async (event) => {
 
     // ------------ Lógica de Disney+ -----------------
     const disneySubjects = [
-      "amazon.com: Sign-in attempt",
-      "amazon.com: Intento de inicio de sesión",
-      "Amazon password assistance",
-      "Your one-time passcode for Disney+",
-      "Tu código de acceso único para Disney+" // Asunto específico de Disney+
+      "Clave de acceso",
+      "Clave de acceso",
+      "Login Flow" // Asunto específico de Disney+
     ];
 
     const disneyLinks = [
@@ -87,11 +85,10 @@ exports.handler = async (event) => {
 
     // ------------ Lógica de Netflix -----------------
     const validSubjects = [
-      "Importante: Cómo actualizar tu Hogar con Netflix",
-      "Importante: Cómo cambiar tu hogar Netflix",
-      "Tu código de acceso temporal de Netflix",
-      "Completa tu solicitud de cambio de contraseña",
-      "Completa tu solicitud de restablecimiento de contraseña"
+
+
+
+      
     ];
 
     const validLinks = [
