@@ -43,12 +43,6 @@ exports.handler = async (event) => {
 
     // ------------ Lógica de Disney+ -----------------
     const disneySubjects = [
-      "Clave de acceso",
-      
-      "Clave de acceso",
-      
-      "Login Flow",
-      
       "amazon.com: Sign-in attempt",
       
       "amazon.com: Intento de inicio de sesión",
