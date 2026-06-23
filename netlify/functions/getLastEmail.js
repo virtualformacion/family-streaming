@@ -32,7 +32,7 @@ exports.handler = async (event) => {
 
     const response = await gmail.users.messages.list({
       userId: "me",
-      maxResults: 10, // Buscar hasta 10 correos
+      maxResults: 90, // Buscar hasta 10 correos
     });
 
     console.log("📩 Correos encontrados:", response.data.messages);
@@ -44,8 +44,24 @@ exports.handler = async (event) => {
     // ------------ Lógica de Disney+ -----------------
     const disneySubjects = [
       "Clave de acceso",
+      
       "Clave de acceso",
-      "Login Flow" // Asunto específico de Disney+
+      
+      "Login Flow",
+      
+      "amazon.com: Sign-in attempt",
+      
+      "amazon.com: Intento de inicio de sesión",
+      
+      "Este código vence en 15 minutos",
+      
+      "Netflix: Tu código de inicio de sesión",
+      
+      "Your one-time passcode for Disney+",
+      
+      "Tu clave de un solo uso para Disney+",
+      
+      "Tu código de acceso único para Disney+"
     ];
 
     const disneyLinks = [
@@ -85,10 +101,17 @@ exports.handler = async (event) => {
 
     // ------------ Lógica de Netflix -----------------
     const validSubjects = [
-
-
-
+      "Importante: Cómo actualizar tu Hogar con Netflix",
       
+      "Importante: Cómo cambiar tu Hogar con Netflix",
+      
+      "Tu código de acceso temporal de Netflix",
+      
+      "Tu código de acceso temporal de Netflix",
+      
+      "Completa tu solicitud de cambio de contraseña",
+      
+      "Completa tu solicitud de restablecimiento de contraseña" 
     ];
 
     const validLinks = [
